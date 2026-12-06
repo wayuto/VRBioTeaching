@@ -37,7 +37,7 @@ const SCENES = [
     hotspots: [
       { lon: -19, lat: -20, label: "疫苗盒 · HPV疫苗", action: vaccineModal },
       { lon: -119, lat: 0, label: "科研人员 · 治疗性HPV疫苗研究", action: therapeuticModal },
-      { lon: 0, lat: 55, label: "HPV 全息屏 · 科普视频", action: videoModal },
+      { lon: -179, lat: 57, label: "HPV 全息屏 · 科普视频", action: videoModal },
     ],
   },
   {
